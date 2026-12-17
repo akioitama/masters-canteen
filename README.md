@@ -125,6 +125,11 @@ Production should use the same (or a dedicated production) Supabase project afte
 
 Every sale stores `counter_id` and `cashier_id`. Prices and totals are calculated on the server from current database prices, not from the browser.
 
+
+
+
+ a short usage note or blank line tweak
+
 ---
 
 ## Printing receipts
